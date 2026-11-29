@@ -1,4 +1,4 @@
-<a href="https://cjnaidoo.github.io"><img src="logo.png" alt="CJN logo" width="330" align="left" hspace="12" vspace="50"></a>
+<a href="https://cjnaidoo.github.io"><img src="logo.png" alt="CJN logo" width="330" align="left" hspace="12" vspace="80"></a>
 
 ```js
 // index.js
