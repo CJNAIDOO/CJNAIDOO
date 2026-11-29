@@ -85,7 +85,7 @@ digestible ideas second nature to me.
 
 ## More about me
 
-- 🎓 BCAD (Application Development), IIE Emeris Waterfall: graduating with distinction, May 2027
+- 🎓 BCAD (Application Development), IIE Emeris Waterfall. Completed Nov 2026, graduating with distinction, May 2027
 - 🧑‍🏫 Tutor for PROG6112 for IIE Emeris Online; before that, I successfully ran my own tutoring company for five years
 - 🕹️ I build games for fun, like Tetris and Ilifa, an action-adventure platformer that started at a school hackathon and grew beyond it. Both are playable in my [portfolio](https://cjnaidoo.github.io).
 
