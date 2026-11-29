@@ -5,16 +5,16 @@ using SouthAfrica.Johannesburg;
 
 var me = new Developer
 {
-    Name      = "Cameron J. Naidoo",
-    Role      = "Full-Stack Software Developer",
-    Builds    = ["Web", "Mobile", "Desktop"],
-    Languages = ["C#", "Java", "JavaScript", "TypeScript", "Kotlin", "SQL"],
-    Web       = ["ASP.NET Core", "React", "Node.js", "Express", "REST APIs"],
-    Mobile    = ["Android"],
-    Data      = ["SQL Server", "Oracle PL/SQL", "MongoDB", "Firebase"],
-    Tooling   = ["Azure", "Docker", "GitHub Actions", "Git"],
-    OpenTo    = ["Graduate", "Junior"],
-    Cities    = ["Johannesburg", "Pretoria", "Cape Town"],
+    Name            = "Cameron J. Naidoo",
+    Role            = "Software Developer",
+    Builds          = ["Web", "Mobile", "Desktop"],
+    Languages       = ["C#", "Java", "JavaScript", "TypeScript", "Kotlin", "SQL"],
+    Web             = ["ASP.NET Core", "React", "Node.js", "Express", "REST APIs"],
+    Mobile          = ["Android", "WPF (MVVM)"],
+    Data            = ["SQL Server", "Oracle PL/SQL", "MongoDB", "Firebase"],
+    Tooling         = ["Azure", "Docker", "GitHub Actions", "Git"],
+    ExperienceLevel = ["Graduate", "Junior"],
+    Cities          = ["Johannesburg", "Pretoria", "Cape Town"],
 };
 
 me.SayHi();
