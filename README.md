@@ -1,0 +1,85 @@
+# Hi, I'm Cameron J. Naidoo 👋
+
+```csharp
+using SouthAfrica.Johannesburg;
+
+var me = new Developer
+{
+    Name            = "Cameron J. Naidoo",
+    Role            = "Software Developer",
+    Builds          = ["Web", "Mobile", "Desktop"],
+    Languages       = ["C#", "Java", "JavaScript", "TypeScript", "Kotlin", "SQL"],
+    Web             = ["ASP.NET Core", "React", "Node.js", "Express", "REST APIs"],
+    Mobile          = ["Android", "WPF (MVVM)"],
+    Data            = ["SQL Server", "Oracle PL/SQL", "MongoDB", "Firebase"],
+    Tooling         = ["Azure", "Docker", "GitHub Actions", "Git"],
+    ExperienceLevel = ["Graduate", "Junior"],
+    Cities          = ["Johannesburg", "Pretoria", "Cape Town"],
+};
+
+me.SayHi();
+```
+
+```console
+C:\Users\Cameron> dotnet run
+Hi, I'm Cameron, a software developer building full-stack web, mobile and desktop apps,
+from the database to the interface. Before code, I ran my own tutoring company for five
+years, which taught me to break problems down and explain them clearly.
+```
+
+---
+
+## Some of my latest projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/CJNAIDOO/Smart-X"><img src="screenshots/smart-x.png" alt="Smart-X IoT Mesh screenshot" width="100%"></a>
+<h3><a href="https://github.com/CJNAIDOO/Smart-X"><b>Smart-X IoT Mesh</b></a></h3>
+<p>Smart-device monitoring. My own AVL tree searches 1 million readings in 21&nbsp;µs; BFS, Prim and Dijkstra reroute the mesh when a node fails.</p>
+<p><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"> <img src="https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="WPF"></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://theloopweb7315.z1.web.core.windows.net/"><img src="screenshots/said.png" alt="SAID Outreach App screenshot" width="100%"></a>
+<h3><a href="https://theloopweb7315.z1.web.core.windows.net/"><b>SAID Outreach App</b></a></h3>
+<p>Live web app for SAID, team of five. I built the back-end API, database, security, CI/CD and Azure hosting. 🏆 Best Presentation and People's Choice Award.</p>
+<p><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/CJNAIDOO/Hustlehub-Plus"><img src="screenshots/hustlehub.png" alt="HustleHub+ screenshot" width="100%"></a>
+<h3><a href="https://github.com/CJNAIDOO/Hustlehub-Plus"><b>HustleHub+</b></a></h3>
+<p>Freelance marketplace for South Africa. I led the back end: SARS-based tax estimator, account lockout, audit logging and security scanning in CI.</p>
+<p><img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/CJNAIDOO/Peak-Hiking-Application"><img src="screenshots/peak.png" alt="Peak screenshot" width="100%"></a>
+<h3><a href="https://github.com/CJNAIDOO/Peak-Hiking-Application"><b>Peak</b></a></h3>
+<p>Offline-first hiking companion: GPS tracking without signal, stats and recaps, in English, isiZulu and isiXhosa.</p>
+<p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/CJNAIDOO/Better-Budget"><img src="screenshots/betterbudget.png" alt="BetterBudget screenshot" width="100%"></a>
+<h3><a href="https://github.com/CJNAIDOO/Better-Budget"><b>BetterBudget</b></a></h3>
+<p>Android budgeting app: log expenses with receipt photos and set monthly goals per category.</p>
+<p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/CJNAIDOO/Sekuriti"><img src="screenshots/sekuriti.png" alt="Sekuriti screenshot" width="100%"></a>
+<h3><a href="https://github.com/CJNAIDOO/Sekuriti"><b>Sekuriti</b></a></h3>
+<p>Cybersecurity awareness chatbot for the desktop.</p>
+<p><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="WPF"> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"></p>
+</td>
+</tr>
+</table>
+
+---
+
+## More about me
+
+- 🎓 BCAD (Application Development), IIE Emeris Waterfall: graduating with distinction, May 2027
+- 🧑‍🏫 Tutor for PROG6112 at IIE Emeris Online; before that, ran my own tutoring company for five years
+- 🕹️ I build games for fun, like Tetris and Ilifa, an action-adventure platformer that started at a school hackathon and grew beyond it. Both are playable in my [portfolio](https://cjnaidoo.github.io).
