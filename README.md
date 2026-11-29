@@ -1,31 +1,42 @@
 # Hi, I'm Cameron J. Naidoo 👋
 
-```csharp
-using SouthAfrica.Johannesburg;
+<table>
+<tr>
+<td width="62%" valign="top">
 
-var me = new Developer
-{
-    Name            = "Cameron J. Naidoo",
-    Role            = "Software Developer",
-    Builds          = ["Web", "Mobile", "Desktop"],
-    Languages       = ["C#", "Java", "JavaScript", "TypeScript", "Kotlin", "SQL"],
-    Web             = ["ASP.NET Core", "React", "Node.js", "Express", "REST APIs"],
-    Mobile          = ["Android", "WPF (MVVM)"],
-    Data            = ["SQL Server", "Oracle PL/SQL", "MongoDB", "Firebase"],
-    Tooling         = ["Azure", "Docker", "GitHub Actions", "Git"],
-    ExperienceLevel = ["Graduate", "Junior"],
-    Cities          = ["Johannesburg", "Pretoria", "Cape Town"],
+```js
+// index.js
+const me = {
+  name: "Cameron J. Naidoo",
+  role: "Software Developer",
+  builds: ["Web", "Mobile", "Desktop"],
+  languages: ["C#", "Java", "JS", "TS", "Kotlin", "SQL"],
+  web: ["ASP.NET Core", "React", "Node.js", "Express"],
+  mobile: ["Android", "WPF (MVVM)"],
+  data: ["SQL Server", "Oracle", "MongoDB", "Firebase"],
+  tooling: ["Azure", "Docker", "GitHub Actions"],
+  experienceLevel: ["Graduate", "Junior"],
+  cities: ["Johannesburg", "Pretoria", "Cape Town"],
 };
 
-me.SayHi();
+sayHi(me);
 ```
 
 ```console
-C:\Users\Cameron> dotnet run
-Hi, I'm Cameron, a software developer building full-stack web, mobile and desktop apps,
-from the database to the interface. Before code, I ran my own tutoring company for five
-years, which taught me to break problems down and explain them clearly.
+C:\Users\Cameron> node index.js
+Hi, I'm Cameron, a software developer building
+full-stack web, mobile and desktop apps, from the
+database to the interface. Before code, I ran my
+own tutoring company for five years, which taught
+me to break problems down and explain them clearly.
 ```
+
+</td>
+<td width="38%" align="center" valign="middle">
+<a href="https://cjnaidoo.github.io"><img src="logo.png" alt="CJN logo" width="240"></a>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -83,3 +94,11 @@ years, which taught me to break problems down and explain them clearly.
 - 🎓 BCAD (Application Development), IIE Emeris Waterfall: graduating with distinction, May 2027
 - 🧑‍🏫 Tutor for PROG6112 at IIE Emeris Online; before that, ran my own tutoring company for five years
 - 🕹️ I build games for fun, like Tetris and Ilifa, an action-adventure platformer that started at a school hackathon and grew beyond it. Both are playable in my [portfolio](https://cjnaidoo.github.io).
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CJNAIDOO/CJNAIDOO/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CJNAIDOO/CJNAIDOO/output/github-snake.svg">
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/CJNAIDOO/CJNAIDOO/output/github-snake.svg">
+</picture>
