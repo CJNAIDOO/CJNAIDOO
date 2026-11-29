@@ -3,10 +3,6 @@
 A **Software developer** that thrives when building full-stack web, mobile and desktop apps.
 Based in Johannesburg, open to graduate and junior developer roles in **Johannesburg, Pretoria and Cape Town**.
 
-🎮 **Portfolio:** [cjnaidoo.github.io](https://cjnaidoo.github.io)
-💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/cameron-joshua-naidoo-343a9b264/)
-📫 **Email:** naidoocj2019@gmail.com
-
 ---
 
 ## What I work with (primarily)
