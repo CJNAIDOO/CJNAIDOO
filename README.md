@@ -1,17 +1,16 @@
 # Hi, I'm Cameron J. Naidoo 👋
 
-A **Software developer** that thrives when building full-stack web, mobile and desktop apps.
-Based in Johannesburg, open to graduate and junior developer roles in **Johannesburg, Pretoria and Cape Town**.
+Software developer building full-stack web, mobile and desktop apps, from the database to the interface. Before code, I ran my own tutoring company for five years, which taught me to break problems down and explain them clearly.
 
----
+Open to graduate and junior developer roles in Johannesburg, Pretoria and Cape Town.
 
-## What I work with (primarily)
+## Comfortable with
 
-**Languages:** C# · Java · JavaScript · TypeScript · Kotlin · SQL
-**Web:** ASP.NET Core · React · Node.js · Express · REST APIs
-**Mobile & desktop:** Android · WPF (MVVM)
-**Data:** SQL Server · Oracle PL/SQL · MongoDB · Firebase
-**Cloud & tooling:** Azure · Docker · GitHub Actions (CI/CD) · Git
+- **Languages:** C# · Java · JavaScript · TypeScript · Kotlin · SQL
+- **Web:** ASP.NET Core · React · Node.js · Express · REST APIs
+- **Mobile & desktop:** Android · WPF (MVVM)
+- **Data:** SQL Server · Oracle PL/SQL · MongoDB · Firebase
+- **Cloud & tooling:** Azure · Docker · GitHub Actions (CI/CD) · Git
 
 ---
 
@@ -30,6 +29,6 @@ Based in Johannesburg, open to graduate and junior developer roles in **Johannes
 
 ## more about me
 
-- 🎓 BCAD (Application Development), IIE Emeris Waterfall, graduating (with distinction) May 2027
-- 🧑‍🏫 PROG6112w Tutor for IIE Emeris Online;  successfully ran my own tutoring company for five years
-- 🕹️ I enjoy developing games of my own like Tetris and Ilifa (an action-adventure platformer built for a school hackathon, but eventually grew beyong that) for fun
+- 🎓 BCAD (Application Development), IIE Emeris Waterfall, graduating (with distinction) May 2027 <br>
+- 🧑‍🏫 PROG6112w Tutor for IIE Emeris Online;  successfully ran my own tutoring company for five years <br>
+- 🕹️ I enjoy developing games of my own like Tetris and Ilifa (an action-adventure platformer built for a school hackathon, but eventually grew beyong that) for fun <br>
