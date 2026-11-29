@@ -1,4 +1,4 @@
-<a href="https://cjnaidoo.github.io"><img src="logo.png" alt="CJN logo" width="330" align="left" hspace="12"></a>
+<a href="https://cjnaidoo.github.io"><img src="logo.png" alt="CJN logo" width="330" align="left" hspace="12" vspace="50"></a>
 
 ```js
 // index.js
@@ -20,10 +20,11 @@ sayHi(me);
 
 ```console
 C:\Users\Cameron> node index.js
-Hi, I'm Cameron, a software developer building full-stack web, mobile
-and desktop apps, from the database to the interface. Before code, I ran
-my own tutoring company for five years, which taught me to break
-problems down and explain them clearly.
+Hi, I'm Cameron, a software developer building full-stack
+web, mobile and desktop apps, from the database to the
+interface. Before code, I ran my own tutoring company for
+five years, which taught me to break problems down and
+explain them clearly.
 ```
 
 <br clear="left">
