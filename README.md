@@ -1,8 +1,4 @@
-# Hi, I'm Cameron J. Naidoo 👋
-
-<table>
-<tr>
-<td width="62%" valign="top">
+<a href="https://cjnaidoo.github.io"><img src="logo.png" alt="CJN logo" width="330" align="left" hspace="12"></a>
 
 ```js
 // index.js
@@ -24,19 +20,13 @@ sayHi(me);
 
 ```console
 C:\Users\Cameron> node index.js
-Hi, I'm Cameron, a software developer building
-full-stack web, mobile and desktop apps, from the
-database to the interface. Before code, I ran my
-own tutoring company for five years, which taught
-me to break problems down and explain them clearly.
+Hi, I'm Cameron, a software developer building full-stack web, mobile
+and desktop apps, from the database to the interface. Before code, I ran
+my own tutoring company for five years, which taught me to break
+problems down and explain them clearly.
 ```
 
-</td>
-<td width="38%" align="center" valign="middle">
-<a href="https://cjnaidoo.github.io"><img src="logo.png" alt="CJN logo" width="240"></a>
-</td>
-</tr>
-</table>
+<br clear="left">
 
 ---
 
