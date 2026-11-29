@@ -46,7 +46,7 @@ digestible ideas second nature to me.
 </td>
 <td width="50%" valign="top">
 <a href="https://theloopweb7315.z1.web.core.windows.net/"><img src="screenshots/said.png" alt="SAID Outreach App screenshot" width="100%"></a>
-<h3><a href="https://theloopweb7315.z1.web.core.windows.net/"><b>SAID Outreach App</b></a></h3>
+<h3><a href="https://theloopweb7315.z1.web.core.windows.net/"><b>SAID Mobile Outreach App</b></a></h3>
 <p>Live web app for SAID. I built the back-end API, database, security features, and was responsible for the CI/CD and Azure hosting. 🏆 Best Presentation;🏆People's Choice Award.</p>
 <p><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"></p>
 </td>
