@@ -4,7 +4,7 @@
 // index.js
 const me = {
   name: "Cameron J. Naidoo",
-  role: "Software Developer",
+  role: "Full-Stack Software Developer",
   builds: ["Web", "Mobile", "Desktop"],
   languages: ["C#", "Java", "JS", "TS", "Kotlin", "SQL"],
   web: ["ASP.NET Core", "React", "Node.js", "Express"],
