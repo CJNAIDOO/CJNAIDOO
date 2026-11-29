@@ -19,15 +19,11 @@ sayHi(me);
 ```
 
 ```console
-C:\Users\Cameron> node index.js
-Hi, I'm Cameron, a full-stack software developer
-that thrives at building full-stack
-web, mobile and desktop apps that
-solve problems in the real world.
-Before pursuing computer science,
-I ran my own tutoring company for five years.
-This makes breaking down complex concepts into simpler,
-digestible ideas second nature to me.
+Hi, I'm Cameron, a full-stack developer who builds web,
+mobile and desktop apps that solve real-world problems.
+Before computer science, I ran my own tutoring company
+for five years, so breaking complex ideas into simple
+ones comes naturally.
 ```
 
 <br clear="left">
